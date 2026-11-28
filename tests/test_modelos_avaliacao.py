@@ -209,3 +209,13 @@ def test_m4_menos_inse_retira_so_o_inse():
     assert todas - set(s["M4 − INSE"]) == {"ESC_INSE"}
     assert todas - set(s["M5: completo sem INSE"]) == {"ESC_INSE", "ESC_PC_FORMACAO_DOCENTE_INICIAL"}
 
+
+def test_n_preditores_conta_um_indice_por_tema():
+    from saeb_alfab.robustez import n_preditores
+    meta = pd.DataFrame({"variavel": ["ESC_INSE", "ESC_PC_FORMACAO_DOCENTE_INICIAL", "GEO_ID_REGIAO",
+                                      "PROF_A", "PROF_B", "CTX_N_TURMAS", "DIR_C"],
+                         "tema": [None, None, None, "Formação", "Formação", "Formação", "Clima"]})
+    cols = meta.variavel.tolist()
+    assert n_preditores(cols, meta, indices_tema=False) == 7
+    assert n_preditores(cols, meta, indices_tema=True) == 5     # 3 fora dos questionários + 2 índices
+

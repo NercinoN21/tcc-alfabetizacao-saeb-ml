@@ -12,7 +12,7 @@ from sklearn.metrics import mean_absolute_error, r2_score, roc_auc_score
 from sklearn.model_selection import KFold
 
 from .avaliacao import cv_repetida, ic_diferenca_pareada
-from .modelos import X_de, montar_preprocessador, selecionar_variaveis
+from .modelos import X_de, bloco_de, montar_preprocessador, selecionar_variaveis
 
 
 def blocos(meta_sel: pd.DataFrame) -> dict[str, list[str]]:
@@ -22,6 +22,16 @@ def blocos(meta_sel: pd.DataFrame) -> dict[str, list[str]]:
             "geo": [x for x in v if x.startswith("GEO_")],
             "prof": [x for x in v if x.startswith("PROF_") or x == "CTX_N_TURMAS"],
             "dir": [x for x in v if x.startswith("DIR_")]}
+
+
+def n_preditores(cols, meta_sel: pd.DataFrame, indices_tema: bool) -> int:
+    """Colunas que o modelo recebe. Na M7, cada (bloco, tema) dos questionários vira um único índice."""
+    if not indices_tema:
+        return len(cols)
+    tema = meta_sel.set_index("variavel")["tema"]
+    fora = [v for v in cols if bloco_de(v) is None]
+    temas = {(bloco_de(v), tema.get(v, "Sem tema")) for v in cols if bloco_de(v)}
+    return len(fora) + len(temas)
 
 
 def especificacoes(meta_sel: pd.DataFrame) -> dict[str, list[str]]:
@@ -54,7 +64,9 @@ def ablacao(pop, meta_sel, alvo, trilha, nome, params, cfg) -> pd.DataFrame:
     for k, r in res.items():
         ic = ic_diferenca_pareada(r["mae_dobras"] - ref)            # > 0  => pior que o completo
         ic1 = ic_diferenca_pareada(r["mae_dobras"] - ref1)          # < 0  => melhor que INSE + geografia
-        linhas[k] = {"n variáveis": len(specs[k]), "MAE (CV)": r["MAE"], "MAE baseline": r["MAE_baseline"],
+        linhas[k] = {"n variáveis": len(specs[k]),
+                     "n preditores no modelo": n_preditores(specs[k], meta_sel, k.startswith("M7")),
+                     "MAE (CV)": r["MAE"], "MAE baseline": r["MAE_baseline"],
                      "ganho vs baseline (%)": r["ganho_%"], "R² (CV)": r["R2"],
                      "Δ MAE vs M4": ic["media"], "IC95% inf": ic["ic_inf"], "IC95% sup": ic["ic_sup"],
                      "Δ MAE vs M1": ic1["media"], "IC95% inf vs M1": ic1["ic_inf"], "IC95% sup vs M1": ic1["ic_sup"]}
