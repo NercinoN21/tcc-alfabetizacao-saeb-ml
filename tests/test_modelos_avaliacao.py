@@ -199,3 +199,13 @@ def test_estabilidade_entre_execucoes_ignora_inse_e_compara_rankings():
     assert r.loc["igual", "Spearman com ref"] == pytest.approx(1.0)
     assert r.loc["inv", "Spearman com ref"] == pytest.approx(-1.0)
     assert r.loc["igual", "1º tema (sem INSE)"] == "a"
+
+
+def test_m4_menos_inse_retira_so_o_inse():
+    from saeb_alfab.robustez import especificacoes
+    meta = pd.DataFrame({"variavel": ["ESC_INSE", "ESC_PC_FORMACAO_DOCENTE_INICIAL", "GEO_ID_REGIAO",
+                                      "PROF_A", "CTX_N_TURMAS", "DIR_B"], "tema": None})
+    s, todas = especificacoes(meta), set(meta.variavel)
+    assert todas - set(s["M4 − INSE"]) == {"ESC_INSE"}
+    assert todas - set(s["M5: completo sem INSE"]) == {"ESC_INSE", "ESC_PC_FORMACAO_DOCENTE_INICIAL"}
+

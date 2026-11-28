@@ -24,22 +24,28 @@ def blocos(meta_sel: pd.DataFrame) -> dict[str, list[str]]:
             "dir": [x for x in v if x.startswith("DIR_")]}
 
 
-def ablacao(pop, meta_sel, alvo, trilha, nome, params, cfg) -> pd.DataFrame:
+def especificacoes(meta_sel: pd.DataFrame) -> dict[str, list[str]]:
+    """Especificações da ablação (Seção 3.9), sem dados, para poder ser testada."""
     b = blocos(meta_sel)
     tudo = meta_sel.variavel.tolist()
-    specs = {
+    return {
         "M0: só INSE": b["inse"],
         "M1: INSE + geografia": b["inse"] + b["geo"],
         "M2: M1 + professor": b["inse"] + b["geo"] + b["prof"],
         "M3: M1 + diretor": b["inse"] + b["geo"] + b["dir"],
         "M4: completo": tudo,
         "M5: completo sem INSE": [x for x in tudo if x not in b["inse"] + b["escola"]],
+        "M4 − INSE": [x for x in tudo if x not in b["inse"]],             # teste da H3: só o INSE sai
         "M6: só professor + diretor": b["prof"] + b["dir"],
         "M4 − professor": [x for x in tudo if x not in b["prof"]],
         "M4 − diretor": [x for x in tudo if x not in b["dir"]],
         "M4 − geografia": [x for x in tudo if x not in b["geo"]],
         "M7: M1 + índices por tema": tudo,          # especificação extra declarada na D1 (antes da execução final)
     }
+
+
+def ablacao(pop, meta_sel, alvo, trilha, nome, params, cfg) -> pd.DataFrame:
+    specs = especificacoes(meta_sel)
     res = {k: cv_repetida(pop, meta_sel[meta_sel.variavel.isin(cols)], alvo, trilha, nome, params, cfg,
                           indices_tema=k.startswith("M7"))
            for k, cols in specs.items()}
