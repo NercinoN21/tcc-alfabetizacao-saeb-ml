@@ -310,6 +310,7 @@ def _descritivas(out: Saida, pop, base_todas, alunos_validos, alunos_interna, de
     out.tabela(niveis, "01_desfechos_por_inse")
     out.tabela(resumo, "01_inse_sozinho")
     out.tabela(DS.funil_binomial(pop), "01_funil_binomial")
+    out.tabela(DS.ruido_desfechos(pop, alunos_validos), "01_ruido_desfechos")
     cob = DS.cobertura_por_variavel(pop, decisoes, prof_cod, dir_cod)
     out.tabela(cob, "01_cobertura_por_variavel")
     out.tabela(DS.cobertura_por_tema(cob), "01_cobertura_por_tema")

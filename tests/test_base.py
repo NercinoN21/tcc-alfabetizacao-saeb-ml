@@ -144,3 +144,20 @@ def test_ic_alfabetizacao_por_rede_contem_a_estimativa():
     t = ic_alfabetizacao_por_rede(aluno, n_boot=300, seed=0)
     for r in t.itertuples():
         assert r._3 <= r._2 <= r._4
+
+
+def test_ruido_desfechos_recupera_ruido_binomial_conhecido():
+    from saeb_alfab.descritivas import ruido_desfechos
+    rng = np.random.default_rng(5)
+    n_esc, n_al = 400, 12
+    esc = np.repeat(np.arange(n_esc), n_al)
+    # proporção: p = 0,5 em todas as escolas, toda a variância entre escolas é ruído (confiabilidade ≈ 0)
+    # proficiência: média verdadeira varia (dp 30) e o ruído é 50/√12 ≈ 14,4 (confiabilidade ≈ 0,81)
+    alunos = pd.DataFrame({"ID_ESCOLA": esc, "ALFAB": rng.binomial(1, .5, esc.size),
+                           "PROFICIENCIA_LP_SAEB": rng.normal(0, 30, n_esc)[esc] + rng.normal(0, 50, esc.size)})
+    g = alunos.groupby("ID_ESCOLA")
+    pop = pd.DataFrame({"N_ALUNOS": g.size(), "Y_PROP_ALFAB": g.ALFAB.mean(), "Y_PROF_MEDIA": g.PROFICIENCIA_LP_SAEB.mean()})
+    tab = ruido_desfechos(pop, alunos)
+    assert abs(tab.loc[("proporção de alfabetizados", "todas"), "confiabilidade"]) < 0.15
+    esperado = 30**2 / (30**2 + 50**2 / n_al)
+    assert tab.loc[("proficiência média em LP", "todas"), "confiabilidade"] == pytest.approx(esperado, abs=0.06)

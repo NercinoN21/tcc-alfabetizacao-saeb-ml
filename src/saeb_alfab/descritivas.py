@@ -109,6 +109,30 @@ def funil_binomial(pop: pd.DataFrame) -> pd.DataFrame:
                       "% fora da banda de 95% do acaso": 100 * float(fora.mean())}, name="valor").to_frame()
 
 
+FAIXAS_N = [(10, 14, "10 a 14 alunos"), (15, 19, "15 a 19 alunos"), (20, 10**6, "20 alunos ou mais")]
+
+
+def ruido_desfechos(pop: pd.DataFrame, alunos: pd.DataFrame) -> pd.DataFrame:
+    """Parcela da variância entre escolas dos desfechos que é só ruído de amostragem dos alunos avaliados.
+    Para cada escola, a variância de amostragem da média é s²/n (s² = variância dos alunos da escola, ddof=1;
+    na proporção, s²/n = p(1-p)/(n-1)). A parcela de ruído é a média de s²/n sobre a variância do desfecho
+    entre escolas, e a confiabilidade é 1 - parcela. Complementa o funil binomial. Sem peso amostral."""
+    a = alunos[alunos.ID_ESCOLA.isin(pop.index)]
+    g = a.groupby("ID_ESCOLA")
+    n = pop["N_ALUNOS"]
+    var_amostra = {"Y_PROP_ALFAB": (g.ALFAB.var(ddof=1) / g.size()).reindex(pop.index),
+                   "Y_PROF_MEDIA": (g.PROFICIENCIA_LP_SAEB.var(ddof=1) / g.size()).reindex(pop.index)}
+    grupos = [("todas", pd.Series(True, index=pop.index))] + [(rot, n.between(lo, hi)) for lo, hi, rot in FAIXAS_N]
+    linhas = []
+    for y, rot_y in DESFECHOS.items():
+        for rot_g, m in grupos:
+            v_entre, v_ruido = float(pop.loc[m, y].var(ddof=1)), float(var_amostra[y][m].mean())
+            linhas.append({"desfecho": rot_y, "escolas": rot_g, "n escolas": int(m.sum()),
+                           "variância entre escolas": v_entre, "variância de amostragem média": v_ruido,
+                           "parcela de ruído": v_ruido / v_entre, "confiabilidade": 1 - v_ruido / v_entre})
+    return pd.DataFrame(linhas).set_index(["desfecho", "escolas"])
+
+
 # ------------------------------------------------------------------ cobertura e ausência (Seções 3.1.2 e 3.5.2)
 def cobertura_por_variavel(pop, decisoes, prof_cod_turma, dir_cod_escola) -> pd.DataFrame:
     """Por item: não resposta entre quem recebeu o questionário, ausência na base por escola (a medida da regra
