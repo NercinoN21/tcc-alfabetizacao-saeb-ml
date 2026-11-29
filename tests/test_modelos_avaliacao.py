@@ -219,3 +219,15 @@ def test_n_preditores_conta_um_indice_por_tema():
     assert n_preditores(cols, meta, indices_tema=False) == 7
     assert n_preditores(cols, meta, indices_tema=True) == 5     # 3 fora dos questionários + 2 índices
 
+
+def test_coeficientes_linear_uma_linha_por_coluna_em_ordem_de_modulo(dados):
+    from saeb_alfab.explicabilidade import coeficientes_linear, resumo_coeficientes
+    df, meta = dados
+    ms = meta[meta.variavel.isin(["A", "B", "C"])]
+    pipe = pipeline_de("prof", "Linear (Elastic Net)", ms, seed=7, params={"alpha": 0.01, "l1_ratio": 0.5})
+    pipe.fit(X_de(df, ms), df.Y_PROP_ALFAB * 100)
+    tab = coeficientes_linear(pipe, ms)
+    assert len(tab) == pipe.named_steps["pre"].get_feature_names_out().size
+    assert tab.coeficiente.abs().is_monotonic_decreasing
+    assert tab.loc["num__A", "coeficiente"] > 0 > tab.loc["num__B", "coeficiente"]
+    assert resumo_coeficientes(tab).loc["total", "colunas"] == len(tab)

@@ -8,6 +8,7 @@
     uv run python -m saeb_alfab.pipeline --apenas descritivas  # só a base + as análises descritivas
     uv run python -m saeb_alfab.pipeline --apenas ranking-pesos  # ranking de temas do SHAP sem × com peso amostral
     uv run python -m saeb_alfab.pipeline --apenas ablacao   # valor incremental dos blocos, com os índices por tema
+    uv run python -m saeb_alfab.pipeline --apenas coeficientes  # coeficientes do modelo linear selecionado
 
 Cada execução grava em reports/execucoes/<data>_<modo>_s<semente>/ (tabelas .csv/.tex, figuras, run_info.json
 com checksums dos dados, versões e commit do git). Nada sobrescreve execuções anteriores.
@@ -37,8 +38,8 @@ from . import painel as PN
 from .avaliacao import (comparar_no_teste, competir, competir_quantilica, cv_repetida, params_busca,
                         selecionar_modelo_final)
 from .config import RAIZ, Config
-from .explicabilidade import (estabilidade, lime_vs_shap, ranking_temas_ponderado, shap_abs_por_escola, shap_por_tema,
-                              shap_por_variavel)
+from .explicabilidade import (coeficientes_linear, estabilidade, lime_vs_shap, ranking_temas_ponderado,
+                              resumo_coeficientes, shap_abs_por_escola, shap_por_tema, shap_por_variavel)
 from .modelos import LINEAR, MODELOS, X_de, particao, pipeline_de, selecionar_variaveis, usa_peso_n
 from .robustez import (ablacao, alfabetizacao_por_rede, ic_alfabetizacao_por_rede, auditar_equidade, construir_base_turma, diagnostico_pesos,
                        ranking_entre_execucoes, sensibilidades, teste_proxies, tres_execucoes)
@@ -183,6 +184,18 @@ def executar(cfg: Config, ate: str = "robustez", apenas: str | None = None) -> P
             print(f"[painel] {rot}: selecionado = {nome}")
         for k, t in PN.agregados(pop, previsto, PAINEL_N_MIN).items():
             out.tabela(t, f"05_painel_{k}")
+        return _fechar(out, info, t0)
+    if apenas == "coeficientes":
+        info["apenas"] = "coeficientes"
+        for tr, (alvo, rot) in TRILHAS.items():
+            res, aj, _ = competir(pop, ms_A, alvo, tr, idx_tr, idx_te, cfg)
+            sel = selecionar_modelo_final(pop, ms_A, alvo, tr, idx_tr, aj, res, cfg)
+            if sel["selecionado"] != LINEAR:
+                raise ValueError(f"coeficientes só valem para o linear; selecionado = {sel['selecionado']}")
+            coef = coeficientes_linear(aj[LINEAR].best_estimator_, ms_A)
+            out.tabela(coef, f"03_coeficientes_{tr}")
+            out.tabela(resumo_coeficientes(coef), f"03_coeficientes_resumo_{tr}")
+            print(f"[coeficientes] {rot}: {int((coef.coeficiente.abs() > 1e-9).sum())} de {len(coef)} ≠ 0")
         return _fechar(out, info, t0)
     if apenas == "figuras-shap":
         info["apenas"] = "figuras-shap"
@@ -360,7 +373,7 @@ def main(argv=None):
     ap.add_argument("--ate", choices=ETAPAS, default="robustez")
     ap.add_argument("--seed", type=int, default=None)
     ap.add_argument("--apenas", choices=["simulador", "painel", "descritivas", "pinball", "pesos", "ranking-pesos", "ablacao", "figuras-shap",
-                                          "ranking-execucoes"],
+                                          "ranking-execucoes", "coeficientes"],
                     default=None)
     a = ap.parse_args(argv)
     cfg = Config()

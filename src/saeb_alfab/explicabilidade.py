@@ -67,6 +67,29 @@ def shap_abs_por_escola(pipe, base, meta_sel, idx, idx_fundo) -> pd.DataFrame:
     return pd.DataFrame(sv, columns=orig, index=idx).T.groupby(level=0).sum().T
 
 
+def coeficientes_linear(pipe, meta_sel: pd.DataFrame) -> pd.DataFrame:
+    """Coeficientes do modelo linear selecionado, uma linha por coluna de entrada, em ordem de |coeficiente|.
+    As colunas não nominais (inclusive as binárias) entram padronizadas: o coeficiente é a variação prevista
+    por 1 desvio-padrão. As categorias one-hot não são padronizadas. Na proporção, a escala é logit."""
+    pre, mdl = pipe.named_steps["pre"], pipe.named_steps["model"]
+    nomes = list(pre.get_feature_names_out())
+    orig = variavel_original(nomes, meta_sel)
+    tema = meta_sel.set_index("variavel")["tema"]
+    tab = pd.DataFrame({"variavel": orig, "tema": [tema.get(v, "Sem tema") for v in orig],
+                        "coeficiente": np.ravel(mdl.coef_)}, index=pd.Index(nomes, name="coluna"))
+    return tab.reindex(tab.coeficiente.abs().sort_values(ascending=False, kind="stable").index)
+
+
+def resumo_coeficientes(coef: pd.DataFrame, tol: float = 1e-9) -> pd.DataFrame:
+    """Colunas e coeficientes diferentes de zero por bloco (a regularização zera parte deles)."""
+    from .modelos import bloco_de
+    bloco = coef.variavel.map(lambda v: bloco_de(v) or ("geografia" if v.startswith("GEO_") else "escola (TS_ESCOLA)"))
+    g = coef.assign(bloco=bloco, nao_zero=coef.coeficiente.abs() > tol).groupby("bloco")
+    tab = pd.DataFrame({"colunas": g.size(), "coeficientes ≠ 0": g.nao_zero.sum()})
+    tab.loc["total"] = tab.sum()
+    return tab
+
+
 def _participacao(T: np.ndarray, w=None) -> np.ndarray:
     m = np.average(T, axis=0, weights=w)
     return m / m.sum()
