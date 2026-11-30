@@ -1,0 +1,430 @@
+coluna,variavel,tema,coeficiente
+num__ESC_INSE,ESC_INSE,Nível socioeconômico (INSE),0.2623461899846227
+num__DIR_TX_Q141__FORA_ESCALA,DIR_TX_Q141__FORA_ESCALA,Merenda escolar,-0.11255323144178585
+num__DIR_TX_Q115,DIR_TX_Q115,Gestão democrática e colegiados,-0.0900567408173662
+num__DIR_TX_Q044__FORA_ESCALA,DIR_TX_Q044__FORA_ESCALA,Infraestrutura — Educação Infantil,-0.07700482979523156
+num__DIR_TX_Q117,DIR_TX_Q117,Gestão democrática e colegiados,0.07369876033607099
+num__DIR_TX_Q218,DIR_TX_Q218,Formação continuada percebida (equipe),-0.06815307034979007
+num__DIR_TX_Q014,DIR_TX_Q014,Formação e carreira do diretor,0.06685741560941076
+num__PROF_TX_Q137,PROF_TX_Q137,Clima escolar — segurança e violência,-0.06045037444652434
+num__PROF_TX_Q128,PROF_TX_Q128,Clima escolar — relação com estudantes,0.06015171470395741
+num__DIR_TX_Q170,DIR_TX_Q170,Composição de turmas e alocação de professores,0.05710170691250907
+num__DIR_TX_Q099,DIR_TX_Q099,Segurança — episódios de violência,-0.056218407602338184
+num__DIR_TX_Q079,DIR_TX_Q079,Interrupções do calendário,-0.05552430825527726
+num__PROF_TX_Q021,PROF_TX_Q021,Formação continuada (curta duração),-0.049911802789906964
+num__DIR_TX_Q094,DIR_TX_Q094,Segurança — episódios de violência,-0.04971389920693824
+nom__GEO_ID_AREA_1,GEO_ID_AREA,Contexto geográfico,-0.0477213780243047
+num__DIR_TX_Q121,DIR_TX_Q121,Parcerias externas,0.04676256195247185
+num__PROF_TX_Q023,PROF_TX_Q023,Formação continuada (curta duração),-0.04623568912229668
+num__DIR_TX_Q144,DIR_TX_Q144,Merenda escolar,0.04604235773262133
+num__DIR_TX_Q191,DIR_TX_Q191,Ações contra repetência e abandono,0.045493375115386654
+num__PROF_TX_Q092,PROF_TX_Q092,Práticas pedagógicas em sala de aula,0.04324495981623443
+num__DIR_TX_Q001,DIR_TX_Q001,Caracterização da escola (etapas oferecidas),0.0407487480747867
+num__DIR_TX_Q004,DIR_TX_Q004,Caracterização da escola (etapas oferecidas),0.03983136179538775
+num__PROF_TX_Q009,PROF_TX_Q009,Hábitos culturais e lazer do professor,-0.039367349105793675
+num__PROF_TX_Q011,PROF_TX_Q011,Hábitos culturais e lazer do professor,-0.03703642650020022
+num__PROF_SEM_QUESTIONARIO,PROF_SEM_QUESTIONARIO,Não resposta ao questionário,-0.03541458189867692
+num__DIR_TX_Q083,DIR_TX_Q083,Interrupções do calendário,-0.03378510537255635
+num__PROF_TX_Q077,PROF_TX_Q077,"Crenças pedagógicas (repetência, avaliações externas)",0.03300679053710531
+num__DIR_TX_Q190__FORA_ESCALA,DIR_TX_Q190__FORA_ESCALA,Ações contra repetência e abandono,0.031583110851408705
+num__DIR_TX_Q043__FORA_ESCALA,DIR_TX_Q043__FORA_ESCALA,Infraestrutura — Educação Infantil,-0.02882931818958372
+num__DIR_TX_Q067,DIR_TX_Q067,Recursos financeiros e de pessoal,0.028538200984791144
+num__DIR_TX_Q027,DIR_TX_Q027,Percepções pedagógicas do diretor,-0.02792087630356206
+num__DIR_TX_Q120,DIR_TX_Q120,Caracterização institucional,-0.026170136994082212
+num__DIR_TX_Q186,DIR_TX_Q186,Ações contra repetência e abandono,0.02565183786871502
+num__DIR_TX_Q157__FORA_ESCALA,DIR_TX_Q157__FORA_ESCALA,Projeto Político-Pedagógico,0.025526540947517613
+num__DIR_TX_Q130,DIR_TX_Q130,Financiamento da escola,-0.02463242227169948
+num__PROF_TX_Q074__FORA_ESCALA,PROF_TX_Q074__FORA_ESCALA,Infraestrutura da sala de aula (percepção),-0.023571694566934368
+num__DIR_TX_Q189,DIR_TX_Q189,Ações contra repetência e abandono,0.023258583965294274
+num__DIR_TX_Q213,DIR_TX_Q213,Formação continuada percebida (equipe),0.022607397438840705
+num__DIR_TX_Q064,DIR_TX_Q064,Recursos financeiros e de pessoal,0.022426011552704746
+num__PROF_TX_Q123,PROF_TX_Q123,Liderança do diretor e colaboração (visão do professor),0.021125716800382437
+num__DIR_TX_Q017,DIR_TX_Q017,Formação e carreira do diretor,0.020238554379720608
+num__DIR_TX_Q020,DIR_TX_Q020,Carga horária e condições de trabalho do diretor,-0.019027177131126845
+num__PROF_TX_Q069,PROF_TX_Q069,Infraestrutura da sala de aula (percepção),0.017483948799007946
+num__DIR_TX_Q038__FORA_ESCALA,DIR_TX_Q038__FORA_ESCALA,Infraestrutura — Educação Infantil,-0.01740653396041559
+num__DIR_TX_Q119,DIR_TX_Q119,Caracterização institucional,0.017146829996680567
+num__DIR_TX_Q204,DIR_TX_Q204,Projetos temáticos,0.015859070465550424
+num__DIR_TX_Q129,DIR_TX_Q129,Financiamento da escola,0.01462108472249822
+num__DIR_TX_Q222,DIR_TX_Q222,Formação continuada percebida (equipe),-0.014524785681393598
+num__DIR_TX_Q102,DIR_TX_Q102,Segurança — episódios de violência,-0.014465836229918146
+num__PROF_TX_Q028,PROF_TX_Q028,Formação continuada (curta duração),0.014443055528165645
+nom__GEO_ID_AREA_2,GEO_ID_AREA,Contexto geográfico,0.014422761461555295
+num__DIR_TX_Q018,DIR_TX_Q018,Carga horária e condições de trabalho do diretor,-0.013440861264440563
+num__DIR_TX_Q219,DIR_TX_Q219,Formação continuada percebida (equipe),-0.012866382259605848
+num__PROF_TX_Q056,PROF_TX_Q056,"Experiência, vínculo e carga horária",0.012708269654259143
+num__DIR_TX_Q142__FORA_ESCALA,DIR_TX_Q142__FORA_ESCALA,Merenda escolar,-0.011805819038064451
+num__DIR_TX_Q031,DIR_TX_Q031,Percepções pedagógicas do diretor,0.01178902508006063
+num__DIR_TX_Q015_A,DIR_TX_Q015_A,Formação e carreira do diretor,0.011466512481286278
+num__PROF_TX_Q103__FORA_ESCALA,PROF_TX_Q103__FORA_ESCALA,"Gestão escolar, PPP e conselho de classe (visão do professor)",0.009979775536001186
+num__DIR_TX_Q036,DIR_TX_Q036,Infraestrutura — equipamentos gerais,-0.009522446226480533
+num__DIR_TX_Q187,DIR_TX_Q187,Ações contra repetência e abandono,0.009488977931844932
+num__PROF_TX_Q051,PROF_TX_Q051,"Experiência, vínculo e carga horária",0.009239261579537162
+num__DIR_TX_Q173,DIR_TX_Q173,Composição de turmas e alocação de professores,0.008832924327460348
+num__PROF_TX_Q024,PROF_TX_Q024,Formação continuada (curta duração),-0.008560216810907802
+num__PROF_TX_Q038,PROF_TX_Q038,Necessidade percebida de formação continuada,-0.00800457787232262
+num__PROF_TX_Q106,PROF_TX_Q106,"Gestão escolar, PPP e conselho de classe (visão do professor)",-0.007126277521437203
+num__DIR_TX_Q188__FORA_ESCALA,DIR_TX_Q188__FORA_ESCALA,Ações contra repetência e abandono,0.0061904518621461214
+num__DIR_TX_Q206,DIR_TX_Q206,Estímulo acadêmico e extracurricular,0.00497193852573609
+num__PROF_TX_Q015,PROF_TX_Q015,Satisfação e identidade profissional,-0.004273645229693965
+num__PROF_TX_Q084,PROF_TX_Q084,Práticas pedagógicas em sala de aula,-0.0039798675077158605
+num__DIR_TX_Q126,DIR_TX_Q126,Parcerias externas,-0.0031112733979331538
+num__DIR_TX_Q145,DIR_TX_Q145,Merenda escolar,0.002567931978395844
+num__DIR_TX_Q105,DIR_TX_Q105,Segurança física e acessibilidade,-0.0019328750221639852
+num__DIR_TX_Q081,DIR_TX_Q081,Interrupções do calendário,-0.0016963844076609762
+num__PROF_TX_Q022,PROF_TX_Q022,Formação continuada (curta duração),-0.0014568741397745979
+num__DIR_TX_Q140__FORA_ESCALA,DIR_TX_Q140__FORA_ESCALA,Merenda escolar,0.0013689331362248436
+num__DIR_TX_Q131,DIR_TX_Q131,Financiamento da escola,-0.0013095063307322534
+num__DIR_TX_Q080,DIR_TX_Q080,Interrupções do calendário,0.0008929965226073485
+num__DIR_TX_Q148,DIR_TX_Q148,Merenda escolar,-0.0007461882648577827
+num__DIR_TX_Q068,DIR_TX_Q068,Atendimento Educacional Especializado (AEE),6.577444572822486e-05
+num__PROF_TX_Q002,PROF_TX_Q002,Perfil demográfico do professor,0.0
+num__PROF_TX_Q008,PROF_TX_Q008,Hábitos culturais e lazer do professor,0.0
+num__PROF_TX_Q010,PROF_TX_Q010,Hábitos culturais e lazer do professor,0.0
+num__PROF_TX_Q012,PROF_TX_Q012,Hábitos culturais e lazer do professor,0.0
+num__PROF_TX_Q013,PROF_TX_Q013,Hábitos culturais e lazer do professor,0.0
+num__PROF_TX_Q014,PROF_TX_Q014,Hábitos culturais e lazer do professor,0.0
+num__PROF_TX_Q016,PROF_TX_Q016,Satisfação e identidade profissional,0.0
+num__PROF_TX_Q017,PROF_TX_Q017,Satisfação e identidade profissional,0.0
+num__PROF_TX_Q018,PROF_TX_Q018,Satisfação e identidade profissional,0.0
+num__PROF_TX_Q019,PROF_TX_Q019,Satisfação e identidade profissional,0.0
+num__PROF_TX_Q020,PROF_TX_Q020,Formação e escolaridade do professor,0.0
+num__PROF_TX_Q025,PROF_TX_Q025,Formação continuada (curta duração),0.0
+num__PROF_TX_Q026,PROF_TX_Q026,Formação continuada (curta duração),0.0
+num__PROF_TX_Q027,PROF_TX_Q027,Formação continuada (curta duração),0.0
+num__PROF_TX_Q029,PROF_TX_Q029,Formação continuada (curta duração),0.0
+num__PROF_TX_Q030,PROF_TX_Q030,Formação continuada (curta duração),0.0
+num__PROF_TX_Q031,PROF_TX_Q031,Formação continuada (curta duração),0.0
+num__PROF_TX_Q032,PROF_TX_Q032,Formação continuada (curta duração),0.0
+num__PROF_TX_Q033,PROF_TX_Q033,Formação continuada (curta duração),0.0
+num__PROF_TX_Q034,PROF_TX_Q034,Pós-graduação do professor,0.0
+num__PROF_TX_Q037,PROF_TX_Q037,Necessidade percebida de formação continuada,0.0
+num__PROF_TX_Q039,PROF_TX_Q039,Necessidade percebida de formação continuada,0.0
+num__PROF_TX_Q040,PROF_TX_Q040,Necessidade percebida de formação continuada,0.0
+num__PROF_TX_Q041,PROF_TX_Q041,Necessidade percebida de formação continuada,0.0
+num__PROF_TX_Q042,PROF_TX_Q042,Necessidade percebida de formação continuada,0.0
+num__PROF_TX_Q043,PROF_TX_Q043,Necessidade percebida de formação continuada,0.0
+num__PROF_TX_Q044,PROF_TX_Q044,Necessidade percebida de formação continuada,0.0
+num__PROF_TX_Q045,PROF_TX_Q045,Necessidade percebida de formação continuada,0.0
+num__PROF_TX_Q046,PROF_TX_Q046,Necessidade percebida de formação continuada,0.0
+num__PROF_TX_Q047,PROF_TX_Q047,Necessidade percebida de formação continuada,0.0
+num__PROF_TX_Q048,PROF_TX_Q048,"Experiência, vínculo e carga horária",0.0
+num__PROF_TX_Q049,PROF_TX_Q049,"Experiência, vínculo e carga horária",0.0
+num__PROF_TX_Q050,PROF_TX_Q050,"Experiência, vínculo e carga horária",0.0
+num__PROF_TX_Q053,PROF_TX_Q053,"Experiência, vínculo e carga horária",0.0
+num__PROF_TX_Q054,PROF_TX_Q054,"Experiência, vínculo e carga horária",0.0
+num__PROF_TX_Q055,PROF_TX_Q055,"Experiência, vínculo e carga horária",0.0
+num__PROF_TX_Q057,PROF_TX_Q057,"Experiência, vínculo e carga horária",0.0
+num__PROF_TX_Q058,PROF_TX_Q058,Infraestrutura da sala de aula (percepção),0.0
+num__PROF_TX_Q059,PROF_TX_Q059,Infraestrutura da sala de aula (percepção),0.0
+num__PROF_TX_Q060,PROF_TX_Q060,Infraestrutura da sala de aula (percepção),0.0
+num__PROF_TX_Q061,PROF_TX_Q061,Infraestrutura da sala de aula (percepção),0.0
+num__PROF_TX_Q062,PROF_TX_Q062,Infraestrutura da sala de aula (percepção),0.0
+num__PROF_TX_Q063,PROF_TX_Q063,Infraestrutura da sala de aula (percepção),0.0
+num__PROF_TX_Q064,PROF_TX_Q064,Infraestrutura da sala de aula (percepção),0.0
+num__PROF_TX_Q065,PROF_TX_Q065,Infraestrutura da sala de aula (percepção),0.0
+num__PROF_TX_Q066,PROF_TX_Q066,Infraestrutura da sala de aula (percepção),0.0
+num__PROF_TX_Q067,PROF_TX_Q067,Infraestrutura da sala de aula (percepção),0.0
+num__PROF_TX_Q068,PROF_TX_Q068,Infraestrutura da sala de aula (percepção),0.0
+num__PROF_TX_Q069__FORA_ESCALA,PROF_TX_Q069__FORA_ESCALA,Infraestrutura da sala de aula (percepção),0.0
+num__PROF_TX_Q070__FORA_ESCALA,PROF_TX_Q070__FORA_ESCALA,Infraestrutura da sala de aula (percepção),0.0
+num__PROF_TX_Q071__FORA_ESCALA,PROF_TX_Q071__FORA_ESCALA,Infraestrutura da sala de aula (percepção),0.0
+num__PROF_TX_Q072__FORA_ESCALA,PROF_TX_Q072__FORA_ESCALA,Infraestrutura da sala de aula (percepção),0.0
+num__PROF_TX_Q073__FORA_ESCALA,PROF_TX_Q073__FORA_ESCALA,Infraestrutura da sala de aula (percepção),0.0
+num__PROF_TX_Q074,PROF_TX_Q074,Infraestrutura da sala de aula (percepção),0.0
+num__PROF_TX_Q075,PROF_TX_Q075,Infraestrutura da sala de aula (percepção),0.0
+num__PROF_TX_Q075__FORA_ESCALA,PROF_TX_Q075__FORA_ESCALA,Infraestrutura da sala de aula (percepção),0.0
+num__PROF_TX_Q076,PROF_TX_Q076,"Crenças pedagógicas (repetência, avaliações externas)",0.0
+num__PROF_TX_Q078,PROF_TX_Q078,"Crenças pedagógicas (repetência, avaliações externas)",0.0
+num__PROF_TX_Q079,PROF_TX_Q079,"Crenças pedagógicas (repetência, avaliações externas)",0.0
+num__PROF_TX_Q081,PROF_TX_Q081,Práticas pedagógicas em sala de aula,0.0
+num__PROF_TX_Q082,PROF_TX_Q082,Práticas pedagógicas em sala de aula,0.0
+num__PROF_TX_Q083,PROF_TX_Q083,Práticas pedagógicas em sala de aula,0.0
+num__PROF_TX_Q085,PROF_TX_Q085,Práticas pedagógicas em sala de aula,0.0
+num__PROF_TX_Q086,PROF_TX_Q086,Práticas pedagógicas em sala de aula,0.0
+num__PROF_TX_Q087,PROF_TX_Q087,Práticas pedagógicas em sala de aula,0.0
+num__PROF_TX_Q088,PROF_TX_Q088,Práticas pedagógicas em sala de aula,0.0
+num__PROF_TX_Q089,PROF_TX_Q089,Práticas pedagógicas em sala de aula,0.0
+num__PROF_TX_Q090,PROF_TX_Q090,Práticas pedagógicas em sala de aula,0.0
+num__PROF_TX_Q091,PROF_TX_Q091,Práticas pedagógicas em sala de aula,0.0
+num__PROF_TX_Q093,PROF_TX_Q093,Práticas pedagógicas em sala de aula,0.0
+num__PROF_TX_Q094,PROF_TX_Q094,Práticas pedagógicas em sala de aula,0.0
+num__PROF_TX_Q095,PROF_TX_Q095,Práticas pedagógicas em sala de aula,0.0
+num__PROF_TX_Q096,PROF_TX_Q096,Práticas pedagógicas em sala de aula,0.0
+num__PROF_TX_Q097,PROF_TX_Q097,Educação especial (AEE) na turma,0.0
+num__PROF_TX_Q098,PROF_TX_Q098,Educação especial (AEE) na turma,0.0
+num__PROF_TX_Q099,PROF_TX_Q099,Educação especial (AEE) na turma,0.0
+num__PROF_TX_Q100,PROF_TX_Q100,"Gestão escolar, PPP e conselho de classe (visão do professor)",0.0
+num__PROF_TX_Q101,PROF_TX_Q101,"Gestão escolar, PPP e conselho de classe (visão do professor)",0.0
+num__PROF_TX_Q101__FORA_ESCALA,PROF_TX_Q101__FORA_ESCALA,"Gestão escolar, PPP e conselho de classe (visão do professor)",0.0
+num__PROF_TX_Q102,PROF_TX_Q102,"Gestão escolar, PPP e conselho de classe (visão do professor)",0.0
+num__PROF_TX_Q102__FORA_ESCALA,PROF_TX_Q102__FORA_ESCALA,"Gestão escolar, PPP e conselho de classe (visão do professor)",0.0
+num__PROF_TX_Q104__FORA_ESCALA,PROF_TX_Q104__FORA_ESCALA,"Gestão escolar, PPP e conselho de classe (visão do professor)",0.0
+num__PROF_TX_Q105__FORA_ESCALA,PROF_TX_Q105__FORA_ESCALA,"Gestão escolar, PPP e conselho de classe (visão do professor)",0.0
+num__PROF_TX_Q115,PROF_TX_Q115,Liderança do diretor e colaboração (visão do professor),0.0
+num__PROF_TX_Q116,PROF_TX_Q116,Liderança do diretor e colaboração (visão do professor),0.0
+num__PROF_TX_Q117,PROF_TX_Q117,Liderança do diretor e colaboração (visão do professor),0.0
+num__PROF_TX_Q118,PROF_TX_Q118,Liderança do diretor e colaboração (visão do professor),0.0
+num__PROF_TX_Q119,PROF_TX_Q119,Liderança do diretor e colaboração (visão do professor),0.0
+num__PROF_TX_Q120,PROF_TX_Q120,Liderança do diretor e colaboração (visão do professor),0.0
+num__PROF_TX_Q121,PROF_TX_Q121,Liderança do diretor e colaboração (visão do professor),0.0
+num__PROF_TX_Q122,PROF_TX_Q122,Liderança do diretor e colaboração (visão do professor),0.0
+num__PROF_TX_Q124,PROF_TX_Q124,Liderança do diretor e colaboração (visão do professor),0.0
+num__PROF_TX_Q125,PROF_TX_Q125,Liderança do diretor e colaboração (visão do professor),0.0
+num__PROF_TX_Q126,PROF_TX_Q126,Liderança do diretor e colaboração (visão do professor),0.0
+num__PROF_TX_Q127,PROF_TX_Q127,Clima escolar — relação com estudantes,0.0
+num__PROF_TX_Q129,PROF_TX_Q129,Clima escolar — relação com estudantes,0.0
+num__PROF_TX_Q130,PROF_TX_Q130,Clima escolar — relação com estudantes,0.0
+num__PROF_TX_Q131,PROF_TX_Q131,Clima escolar — relação com estudantes,0.0
+num__PROF_TX_Q132,PROF_TX_Q132,Clima escolar — relação com estudantes,0.0
+num__PROF_TX_Q133,PROF_TX_Q133,Clima escolar — relação com estudantes,0.0
+num__PROF_TX_Q134,PROF_TX_Q134,Clima escolar — relação com estudantes,0.0
+num__PROF_TX_Q135,PROF_TX_Q135,Clima escolar — segurança e violência,0.0
+num__PROF_TX_Q136,PROF_TX_Q136,Clima escolar — segurança e violência,0.0
+num__PROF_TX_Q138,PROF_TX_Q138,Clima escolar — segurança e violência,0.0
+num__PROF_TX_Q139,PROF_TX_Q139,Clima escolar — segurança e violência,0.0
+num__PROF_TX_Q140,PROF_TX_Q140,Clima escolar — segurança e violência,0.0
+num__PROF_TX_Q141,PROF_TX_Q141,Clima escolar — segurança e violência,0.0
+num__PROF_TX_Q142,PROF_TX_Q142,Clima escolar — segurança e violência,0.0
+num__PROF_TX_Q143,PROF_TX_Q143,Clima escolar — segurança e violência,0.0
+num__PROF_TX_Q144,PROF_TX_Q144,Clima escolar — segurança e violência,0.0
+num__PROF_TX_Q145,PROF_TX_Q145,Clima escolar — segurança e violência,0.0
+num__PROF_TX_Q146,PROF_TX_Q146,Clima escolar — segurança e violência,0.0
+num__PROF_TX_Q147,PROF_TX_Q147,Clima escolar — segurança e violência,0.0
+num__DIR_TX_Q002,DIR_TX_Q002,Caracterização da escola (etapas oferecidas),0.0
+num__DIR_TX_Q003,DIR_TX_Q003,Caracterização da escola (etapas oferecidas),0.0
+num__DIR_TX_Q005,DIR_TX_Q005,Caracterização da escola (etapas oferecidas),0.0
+num__DIR_TX_Q008,DIR_TX_Q008,Perfil demográfico do diretor,0.0
+num__DIR_TX_Q015_B,DIR_TX_Q015_B,Formação e carreira do diretor,0.0
+num__DIR_TX_Q016,DIR_TX_Q016,Formação e carreira do diretor,0.0
+num__DIR_TX_Q019,DIR_TX_Q019,Carga horária e condições de trabalho do diretor,0.0
+num__DIR_TX_Q021,DIR_TX_Q021,Carga horária e condições de trabalho do diretor,0.0
+num__DIR_TX_Q022,DIR_TX_Q022,Carga horária e condições de trabalho do diretor,0.0
+num__DIR_TX_Q023,DIR_TX_Q023,Carga horária e condições de trabalho do diretor,0.0
+num__DIR_TX_Q024,DIR_TX_Q024,Carga horária e condições de trabalho do diretor,0.0
+num__DIR_TX_Q025,DIR_TX_Q025,Carga horária e condições de trabalho do diretor,0.0
+num__DIR_TX_Q026,DIR_TX_Q026,Carga horária e condições de trabalho do diretor,0.0
+num__DIR_TX_Q028,DIR_TX_Q028,Percepções pedagógicas do diretor,0.0
+num__DIR_TX_Q029,DIR_TX_Q029,Percepções pedagógicas do diretor,0.0
+num__DIR_TX_Q032,DIR_TX_Q032,Infraestrutura — equipamentos gerais,0.0
+num__DIR_TX_Q032__FORA_ESCALA,DIR_TX_Q032__FORA_ESCALA,Infraestrutura — equipamentos gerais,0.0
+num__DIR_TX_Q033,DIR_TX_Q033,Infraestrutura — equipamentos gerais,0.0
+num__DIR_TX_Q033__FORA_ESCALA,DIR_TX_Q033__FORA_ESCALA,Infraestrutura — equipamentos gerais,0.0
+num__DIR_TX_Q034,DIR_TX_Q034,Infraestrutura — equipamentos gerais,0.0
+num__DIR_TX_Q034__FORA_ESCALA,DIR_TX_Q034__FORA_ESCALA,Infraestrutura — equipamentos gerais,0.0
+num__DIR_TX_Q035__FORA_ESCALA,DIR_TX_Q035__FORA_ESCALA,Infraestrutura — equipamentos gerais,0.0
+num__DIR_TX_Q036__FORA_ESCALA,DIR_TX_Q036__FORA_ESCALA,Infraestrutura — equipamentos gerais,0.0
+num__DIR_TX_Q037,DIR_TX_Q037,Infraestrutura — equipamentos gerais,0.0
+num__DIR_TX_Q037__FORA_ESCALA,DIR_TX_Q037__FORA_ESCALA,Infraestrutura — equipamentos gerais,0.0
+num__DIR_TX_Q038,DIR_TX_Q038,Infraestrutura — Educação Infantil,0.0
+num__DIR_TX_Q039__FORA_ESCALA,DIR_TX_Q039__FORA_ESCALA,Infraestrutura — Educação Infantil,0.0
+num__DIR_TX_Q040,DIR_TX_Q040,Infraestrutura — Educação Infantil,0.0
+num__DIR_TX_Q040__FORA_ESCALA,DIR_TX_Q040__FORA_ESCALA,Infraestrutura — Educação Infantil,0.0
+num__DIR_TX_Q041__FORA_ESCALA,DIR_TX_Q041__FORA_ESCALA,Infraestrutura — Educação Infantil,0.0
+num__DIR_TX_Q042__FORA_ESCALA,DIR_TX_Q042__FORA_ESCALA,Infraestrutura — Educação Infantil,0.0
+num__DIR_TX_Q045__FORA_ESCALA,DIR_TX_Q045__FORA_ESCALA,Infraestrutura — Educação Infantil,0.0
+num__DIR_TX_Q046__FORA_ESCALA,DIR_TX_Q046__FORA_ESCALA,Infraestrutura — Educação Infantil,0.0
+num__DIR_TX_Q047__FORA_ESCALA,DIR_TX_Q047__FORA_ESCALA,Infraestrutura — Educação Infantil,0.0
+num__DIR_TX_Q048__FORA_ESCALA,DIR_TX_Q048__FORA_ESCALA,Infraestrutura — Educação Infantil,0.0
+num__DIR_TX_Q049__FORA_ESCALA,DIR_TX_Q049__FORA_ESCALA,Infraestrutura — Educação Infantil,0.0
+num__DIR_TX_Q050__FORA_ESCALA,DIR_TX_Q050__FORA_ESCALA,Infraestrutura — Educação Infantil,0.0
+num__DIR_TX_Q051__FORA_ESCALA,DIR_TX_Q051__FORA_ESCALA,Infraestrutura — Educação Infantil,0.0
+num__DIR_TX_Q055,DIR_TX_Q055,Recursos financeiros e de pessoal,0.0
+num__DIR_TX_Q056,DIR_TX_Q056,Recursos financeiros e de pessoal,0.0
+num__DIR_TX_Q057,DIR_TX_Q057,Recursos financeiros e de pessoal,0.0
+num__DIR_TX_Q058,DIR_TX_Q058,Recursos financeiros e de pessoal,0.0
+num__DIR_TX_Q059,DIR_TX_Q059,Recursos financeiros e de pessoal,0.0
+num__DIR_TX_Q060,DIR_TX_Q060,Recursos financeiros e de pessoal,0.0
+num__DIR_TX_Q061,DIR_TX_Q061,Recursos financeiros e de pessoal,0.0
+num__DIR_TX_Q062,DIR_TX_Q062,Recursos financeiros e de pessoal,0.0
+num__DIR_TX_Q063,DIR_TX_Q063,Recursos financeiros e de pessoal,0.0
+num__DIR_TX_Q065,DIR_TX_Q065,Recursos financeiros e de pessoal,0.0
+num__DIR_TX_Q066,DIR_TX_Q066,Recursos financeiros e de pessoal,0.0
+num__DIR_TX_Q069,DIR_TX_Q069,Atendimento Educacional Especializado (AEE),0.0
+num__DIR_TX_Q070,DIR_TX_Q070,Atendimento Educacional Especializado (AEE),0.0
+num__DIR_TX_Q078,DIR_TX_Q078,Interrupções do calendário,0.0
+num__DIR_TX_Q082,DIR_TX_Q082,Interrupções do calendário,0.0
+num__DIR_TX_Q084,DIR_TX_Q084,Interrupções do calendário,0.0
+num__DIR_TX_Q085,DIR_TX_Q085,Interrupções do calendário,0.0
+num__DIR_TX_Q086,DIR_TX_Q086,Interrupções do calendário,0.0
+num__DIR_TX_Q087,DIR_TX_Q087,Interrupções do calendário,0.0
+num__DIR_TX_Q088,DIR_TX_Q088,Interrupções do calendário,0.0
+num__DIR_TX_Q091,DIR_TX_Q091,Segurança — episódios de violência,0.0
+num__DIR_TX_Q092,DIR_TX_Q092,Segurança — episódios de violência,0.0
+num__DIR_TX_Q093,DIR_TX_Q093,Segurança — episódios de violência,0.0
+num__DIR_TX_Q095,DIR_TX_Q095,Segurança — episódios de violência,0.0
+num__DIR_TX_Q096,DIR_TX_Q096,Segurança — episódios de violência,0.0
+num__DIR_TX_Q097,DIR_TX_Q097,Segurança — episódios de violência,0.0
+num__DIR_TX_Q098,DIR_TX_Q098,Segurança — episódios de violência,0.0
+num__DIR_TX_Q100,DIR_TX_Q100,Segurança — episódios de violência,0.0
+num__DIR_TX_Q101,DIR_TX_Q101,Segurança — episódios de violência,0.0
+num__DIR_TX_Q103,DIR_TX_Q103,Segurança — episódios de violência,0.0
+num__DIR_TX_Q104,DIR_TX_Q104,Segurança física e acessibilidade,0.0
+num__DIR_TX_Q106,DIR_TX_Q106,Segurança física e acessibilidade,0.0
+num__DIR_TX_Q107,DIR_TX_Q107,Segurança física e acessibilidade,0.0
+num__DIR_TX_Q108,DIR_TX_Q108,Segurança física e acessibilidade,0.0
+num__DIR_TX_Q109,DIR_TX_Q109,Segurança física e acessibilidade,0.0
+num__DIR_TX_Q110,DIR_TX_Q110,Gestão democrática e colegiados,0.0
+num__DIR_TX_Q111,DIR_TX_Q111,Gestão democrática e colegiados,0.0
+num__DIR_TX_Q112,DIR_TX_Q112,Gestão democrática e colegiados,0.0
+num__DIR_TX_Q122,DIR_TX_Q122,Parcerias externas,0.0
+num__DIR_TX_Q123,DIR_TX_Q123,Parcerias externas,0.0
+num__DIR_TX_Q124,DIR_TX_Q124,Parcerias externas,0.0
+num__DIR_TX_Q125,DIR_TX_Q125,Parcerias externas,0.0
+num__DIR_TX_Q127,DIR_TX_Q127,Parcerias externas,0.0
+num__DIR_TX_Q128,DIR_TX_Q128,Parcerias externas,0.0
+num__DIR_TX_Q132,DIR_TX_Q132,Financiamento da escola,0.0
+num__DIR_TX_Q133,DIR_TX_Q133,Financiamento da escola,0.0
+num__DIR_TX_Q134,DIR_TX_Q134,Financiamento da escola,0.0
+num__DIR_TX_Q135,DIR_TX_Q135,Financiamento da escola,0.0
+num__DIR_TX_Q140,DIR_TX_Q140,Merenda escolar,0.0
+num__DIR_TX_Q143,DIR_TX_Q143,Merenda escolar,0.0
+num__DIR_TX_Q146,DIR_TX_Q146,Merenda escolar,0.0
+num__DIR_TX_Q147,DIR_TX_Q147,Merenda escolar,0.0
+num__DIR_TX_Q149,DIR_TX_Q149,Merenda escolar,0.0
+num__DIR_TX_Q150,DIR_TX_Q150,Merenda escolar,0.0
+num__DIR_TX_Q151,DIR_TX_Q151,Projeto Político-Pedagógico,0.0
+num__DIR_TX_Q152,DIR_TX_Q152,Projeto Político-Pedagógico,0.0
+num__DIR_TX_Q152__FORA_ESCALA,DIR_TX_Q152__FORA_ESCALA,Projeto Político-Pedagógico,0.0
+num__DIR_TX_Q153,DIR_TX_Q153,Projeto Político-Pedagógico,0.0
+num__DIR_TX_Q153__FORA_ESCALA,DIR_TX_Q153__FORA_ESCALA,Projeto Político-Pedagógico,0.0
+num__DIR_TX_Q154,DIR_TX_Q154,Projeto Político-Pedagógico,0.0
+num__DIR_TX_Q154__FORA_ESCALA,DIR_TX_Q154__FORA_ESCALA,Projeto Político-Pedagógico,0.0
+num__DIR_TX_Q155,DIR_TX_Q155,Projeto Político-Pedagógico,0.0
+num__DIR_TX_Q155__FORA_ESCALA,DIR_TX_Q155__FORA_ESCALA,Projeto Político-Pedagógico,0.0
+num__DIR_TX_Q156,DIR_TX_Q156,Projeto Político-Pedagógico,0.0
+num__DIR_TX_Q156__FORA_ESCALA,DIR_TX_Q156__FORA_ESCALA,Projeto Político-Pedagógico,0.0
+num__DIR_TX_Q157,DIR_TX_Q157,Projeto Político-Pedagógico,0.0
+num__DIR_TX_Q158,DIR_TX_Q158,Projeto Político-Pedagógico,0.0
+num__DIR_TX_Q158__FORA_ESCALA,DIR_TX_Q158__FORA_ESCALA,Projeto Político-Pedagógico,0.0
+num__DIR_TX_Q159,DIR_TX_Q159,Projeto Político-Pedagógico,0.0
+num__DIR_TX_Q159__FORA_ESCALA,DIR_TX_Q159__FORA_ESCALA,Projeto Político-Pedagógico,0.0
+num__DIR_TX_Q160,DIR_TX_Q160,Critérios de matrícula,0.0
+num__DIR_TX_Q169,DIR_TX_Q169,Composição de turmas e alocação de professores,0.0
+num__DIR_TX_Q171,DIR_TX_Q171,Composição de turmas e alocação de professores,0.0
+num__DIR_TX_Q172,DIR_TX_Q172,Composição de turmas e alocação de professores,0.0
+num__DIR_TX_Q174,DIR_TX_Q174,Composição de turmas e alocação de professores,0.0
+num__DIR_TX_Q175,DIR_TX_Q175,Composição de turmas e alocação de professores,0.0
+num__DIR_TX_Q176,DIR_TX_Q176,Composição de turmas e alocação de professores,0.0
+num__DIR_TX_Q177,DIR_TX_Q177,Composição de turmas e alocação de professores,0.0
+num__DIR_TX_Q178,DIR_TX_Q178,Composição de turmas e alocação de professores,0.0
+num__DIR_TX_Q179,DIR_TX_Q179,Composição de turmas e alocação de professores,0.0
+num__DIR_TX_Q180,DIR_TX_Q180,Composição de turmas e alocação de professores,0.0
+num__DIR_TX_Q181,DIR_TX_Q181,Composição de turmas e alocação de professores,0.0
+num__DIR_TX_Q182,DIR_TX_Q182,Composição de turmas e alocação de professores,0.0
+num__DIR_TX_Q183,DIR_TX_Q183,Composição de turmas e alocação de professores,0.0
+num__DIR_TX_Q184,DIR_TX_Q184,Composição de turmas e alocação de professores,0.0
+num__DIR_TX_Q185,DIR_TX_Q185,Composição de turmas e alocação de professores,0.0
+num__DIR_TX_Q186__FORA_ESCALA,DIR_TX_Q186__FORA_ESCALA,Ações contra repetência e abandono,0.0
+num__DIR_TX_Q187__FORA_ESCALA,DIR_TX_Q187__FORA_ESCALA,Ações contra repetência e abandono,0.0
+num__DIR_TX_Q188,DIR_TX_Q188,Ações contra repetência e abandono,0.0
+num__DIR_TX_Q189__FORA_ESCALA,DIR_TX_Q189__FORA_ESCALA,Ações contra repetência e abandono,0.0
+num__DIR_TX_Q190,DIR_TX_Q190,Ações contra repetência e abandono,0.0
+num__DIR_TX_Q191__FORA_ESCALA,DIR_TX_Q191__FORA_ESCALA,Ações contra repetência e abandono,0.0
+num__DIR_TX_Q192,DIR_TX_Q192,Ações contra repetência e abandono,0.0
+num__DIR_TX_Q192__FORA_ESCALA,DIR_TX_Q192__FORA_ESCALA,Ações contra repetência e abandono,0.0
+num__DIR_TX_Q193,DIR_TX_Q193,Ações contra repetência e abandono,0.0
+num__DIR_TX_Q193__FORA_ESCALA,DIR_TX_Q193__FORA_ESCALA,Ações contra repetência e abandono,0.0
+num__DIR_TX_Q194,DIR_TX_Q194,Projetos temáticos,0.0
+num__DIR_TX_Q195,DIR_TX_Q195,Projetos temáticos,0.0
+num__DIR_TX_Q196,DIR_TX_Q196,Projetos temáticos,0.0
+num__DIR_TX_Q197,DIR_TX_Q197,Projetos temáticos,0.0
+num__DIR_TX_Q198,DIR_TX_Q198,Projetos temáticos,0.0
+num__DIR_TX_Q199,DIR_TX_Q199,Projetos temáticos,0.0
+num__DIR_TX_Q200,DIR_TX_Q200,Projetos temáticos,0.0
+num__DIR_TX_Q201,DIR_TX_Q201,Projetos temáticos,0.0
+num__DIR_TX_Q202,DIR_TX_Q202,Projetos temáticos,0.0
+num__DIR_TX_Q203,DIR_TX_Q203,Projetos temáticos,0.0
+num__DIR_TX_Q205,DIR_TX_Q205,Estímulo acadêmico e extracurricular,0.0
+num__DIR_TX_Q207,DIR_TX_Q207,Estímulo acadêmico e extracurricular,0.0
+num__DIR_TX_Q208,DIR_TX_Q208,Estímulo acadêmico e extracurricular,0.0
+num__DIR_TX_Q209,DIR_TX_Q209,Estímulo acadêmico e extracurricular,0.0
+num__DIR_TX_Q210,DIR_TX_Q210,Estímulo acadêmico e extracurricular,0.0
+num__DIR_TX_Q212,DIR_TX_Q212,Formação continuada percebida (equipe),0.0
+num__DIR_TX_Q214,DIR_TX_Q214,Formação continuada percebida (equipe),0.0
+num__DIR_TX_Q215,DIR_TX_Q215,Formação continuada percebida (equipe),0.0
+num__DIR_TX_Q216,DIR_TX_Q216,Formação continuada percebida (equipe),0.0
+num__DIR_TX_Q217,DIR_TX_Q217,Formação continuada percebida (equipe),0.0
+num__DIR_TX_Q220,DIR_TX_Q220,Formação continuada percebida (equipe),0.0
+num__DIR_TX_Q221,DIR_TX_Q221,Formação continuada percebida (equipe),0.0
+num__DIR_TX_Q223,DIR_TX_Q223,Formação continuada percebida (equipe),0.0
+num__ESC_PC_FORMACAO_DOCENTE_INICIAL,ESC_PC_FORMACAO_DOCENTE_INICIAL,Formação docente (escola),0.0
+num__CTX_N_TURMAS,CTX_N_TURMAS,Contexto de agregação,0.0
+num__DIR_SEM_QUESTIONARIO,DIR_SEM_QUESTIONARIO,Não resposta ao questionário,0.0
+nom__PROF_TX_Q001_feminino,PROF_TX_Q001,Perfil demográfico do professor,0.0
+nom__PROF_TX_Q001_masculino,PROF_TX_Q001,Perfil demográfico do professor,0.0
+nom__PROF_TX_Q001_não informado,PROF_TX_Q001,Perfil demográfico do professor,0.0
+nom__PROF_TX_Q001_infrequent_sklearn,PROF_TX_Q001,Perfil demográfico do professor,0.0
+nom__PROF_TX_Q052_concursado/efetivo/estável,PROF_TX_Q052,"Experiência, vínculo e carga horária",0.0
+nom__PROF_TX_Q052_contrato clt,PROF_TX_Q052,"Experiência, vínculo e carga horária",0.0
+nom__PROF_TX_Q052_contrato temporário,PROF_TX_Q052,"Experiência, vínculo e carga horária",0.0
+nom__PROF_TX_Q052_não informado,PROF_TX_Q052,"Experiência, vínculo e carga horária",0.0
+nom__PROF_TX_Q052_infrequent_sklearn,PROF_TX_Q052,"Experiência, vínculo e carga horária",0.0
+"nom__PROF_TX_Q109_decisão externa à escola (secretaria de educação, sistema apostilado de ensino etc.)",PROF_TX_Q109,Autonomia pedagógica,0.0
+nom__PROF_TX_Q109_docente da turma,PROF_TX_Q109,Autonomia pedagógica,0.0
+nom__PROF_TX_Q109_equipe gestora,PROF_TX_Q109,Autonomia pedagógica,0.0
+nom__PROF_TX_Q109_não informado,PROF_TX_Q109,Autonomia pedagógica,0.0
+nom__PROF_TX_Q109_todo o corpo docente da escola,PROF_TX_Q109,Autonomia pedagógica,0.0
+"nom__PROF_TX_Q110_decisão externa à escola (secretaria de educação, sistema apostilado de ensino etc.)",PROF_TX_Q110,Autonomia pedagógica,0.0
+nom__PROF_TX_Q110_docente da turma,PROF_TX_Q110,Autonomia pedagógica,0.0
+nom__PROF_TX_Q110_equipe gestora,PROF_TX_Q110,Autonomia pedagógica,0.0
+nom__PROF_TX_Q110_não informado,PROF_TX_Q110,Autonomia pedagógica,0.0
+nom__PROF_TX_Q110_todo o corpo docente da escola,PROF_TX_Q110,Autonomia pedagógica,0.0
+"nom__PROF_TX_Q111_decisão externa à escola (secretaria de educação, sistema apostilado de ensino etc.)",PROF_TX_Q111,Autonomia pedagógica,0.0
+nom__PROF_TX_Q111_docente da turma,PROF_TX_Q111,Autonomia pedagógica,0.0
+nom__PROF_TX_Q111_equipe gestora,PROF_TX_Q111,Autonomia pedagógica,0.0
+nom__PROF_TX_Q111_não informado,PROF_TX_Q111,Autonomia pedagógica,0.0
+nom__PROF_TX_Q111_todo o corpo docente da escola,PROF_TX_Q111,Autonomia pedagógica,0.0
+"nom__PROF_TX_Q112_decisão externa à escola (secretaria de educação, sistema apostilado de ensino etc.)",PROF_TX_Q112,Autonomia pedagógica,0.0
+nom__PROF_TX_Q112_docente da turma,PROF_TX_Q112,Autonomia pedagógica,0.0
+nom__PROF_TX_Q112_equipe gestora,PROF_TX_Q112,Autonomia pedagógica,0.0
+nom__PROF_TX_Q112_não informado,PROF_TX_Q112,Autonomia pedagógica,0.0
+nom__PROF_TX_Q112_todo o corpo docente da escola,PROF_TX_Q112,Autonomia pedagógica,0.0
+"nom__PROF_TX_Q113_decisão externa à escola (secretaria de educação, sistema apostilado de ensino etc.)",PROF_TX_Q113,Autonomia pedagógica,0.0
+nom__PROF_TX_Q113_docente da turma,PROF_TX_Q113,Autonomia pedagógica,0.0
+nom__PROF_TX_Q113_equipe gestora,PROF_TX_Q113,Autonomia pedagógica,0.0
+nom__PROF_TX_Q113_não informado,PROF_TX_Q113,Autonomia pedagógica,0.0
+nom__PROF_TX_Q113_todo o corpo docente da escola,PROF_TX_Q113,Autonomia pedagógica,0.0
+"nom__PROF_TX_Q114_decisão externa à escola (secretaria de educação, sistema apostilado de ensino etc.)",PROF_TX_Q114,Autonomia pedagógica,0.0
+nom__PROF_TX_Q114_docente da turma,PROF_TX_Q114,Autonomia pedagógica,0.0
+nom__PROF_TX_Q114_equipe gestora,PROF_TX_Q114,Autonomia pedagógica,0.0
+nom__PROF_TX_Q114_não informado,PROF_TX_Q114,Autonomia pedagógica,0.0
+nom__PROF_TX_Q114_todo o corpo docente da escola,PROF_TX_Q114,Autonomia pedagógica,0.0
+nom__DIR_TX_Q007_feminino,DIR_TX_Q007,Perfil demográfico do diretor,0.0
+nom__DIR_TX_Q007_masculino,DIR_TX_Q007,Perfil demográfico do diretor,0.0
+nom__DIR_TX_Q007_não informado,DIR_TX_Q007,Perfil demográfico do diretor,0.0
+nom__DIR_TX_Q007_infrequent_sklearn,DIR_TX_Q007,Perfil demográfico do diretor,0.0
+nom__GEO_ID_REGIAO_1,GEO_ID_REGIAO,Contexto geográfico,0.0
+nom__GEO_ID_REGIAO_2,GEO_ID_REGIAO,Contexto geográfico,0.0
+nom__GEO_ID_REGIAO_3,GEO_ID_REGIAO,Contexto geográfico,0.0
+nom__GEO_ID_REGIAO_4,GEO_ID_REGIAO,Contexto geográfico,0.0
+nom__GEO_ID_REGIAO_5,GEO_ID_REGIAO,Contexto geográfico,0.0
+nom__GEO_ID_UF_11,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_12,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_13,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_14,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_15,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_16,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_17,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_21,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_22,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_23,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_24,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_25,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_26,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_27,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_28,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_29,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_31,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_32,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_33,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_35,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_41,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_42,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_43,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_50,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_51,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_52,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_UF_53,GEO_ID_UF,Contexto geográfico,0.0
+nom__GEO_ID_LOCALIZACAO_1,GEO_ID_LOCALIZACAO,Contexto geográfico,0.0
+nom__GEO_ID_LOCALIZACAO_2,GEO_ID_LOCALIZACAO,Contexto geográfico,0.0
