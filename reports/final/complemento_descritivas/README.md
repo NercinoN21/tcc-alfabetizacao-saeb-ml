@@ -53,3 +53,12 @@ uv run python -m saeb_alfab.pipeline --modo completo --apenas descritivas
 2110, código `ef2b140`, proveniência em `run_info_unicidade.json`). Todas as demais tabelas dessa nova execução
 saíram idênticas, byte a byte, às congeladas aqui. Depois dos filtros, há 1.045 questionários de professor para
 1.045 turmas e 904 de diretor para 904 escolas, sem chave repetida.
+
+## Acréscimo: ruído de amostragem dos desfechos (commit `0942dab`)
+
+`01_ruido_desfechos` foi gerada depois, pela mesma etapa (`--apenas descritivas`, modo completo, semente 2110,
+código `0942dab`, proveniência em `run_info_ruido.json`). Todas as demais tabelas dessa nova execução saíram
+idênticas, byte a byte, às congeladas aqui. Para cada escola, a variância de amostragem da média é s²/n (na
+proporção, p(1−p)/(n−1)). A parcela de ruído é a média dessa variância sobre a variância do desfecho entre
+escolas, e a confiabilidade é 1 − parcela. Na proporção de alfabetizados, a parcela é de 16,1% (18,5% nas escolas
+com 10 a 14 alunos). Na proficiência média, é de 12,4%. Sem peso amostral.
