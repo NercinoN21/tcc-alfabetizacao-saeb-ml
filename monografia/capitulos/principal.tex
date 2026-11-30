@@ -1801,7 +1801,11 @@ com intervalo de confiança de 95\%
 obtido pelo teste $t$ corrigido de \citeonline{nadeau2003inference}. Como os
 hiperparâmetros são os escolhidos para o conjunto completo, a comparação
 tende a favorecê-lo, o que torna conservadora qualquer conclusão de que um
-bloco não acrescenta poder preditivo. As especificações que retiram um bloco
+bloco não acrescenta poder preditivo. A ablação usa as 604 escolas,
+inclusive as 20\% reservadas para o teste, com os hiperparâmetros
+escolhidos só no treino. Suas diferenças de MAE servem para comparar as
+especificações entre si. O erro de generalização do modelo selecionado é o
+medido no conjunto de teste. As especificações que retiram um bloco
 por vez do conjunto completo (9) e a que retira só o INSE (6) aplicam a regra de
 decisão das hipóteses (Seção~\ref{sec:hipoteses}). As demais descrevem o
 ganho acumulado de cada bloco a partir do INSE e da geografia.
