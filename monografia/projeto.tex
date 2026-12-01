@@ -14,30 +14,23 @@
 
 \begin{resumo}
 Este trabalho mede quanto os questionários contextuais de professor e de
-diretor acrescentam, fora da amostra, à previsão dos desfechos das escolas
-públicas do 2º ano do Ensino Fundamental além do nível socioeconômico
-(INSE) e da geografia. Com os microdados do Saeb 2023, a análise integra as
-bases de aluno, escola, professor e diretor numa base de 604 escolas e
-modela duas trilhas no nível da escola, a proporção de alunos alfabetizados
-e a proficiência média em Língua Portuguesa. Modelos lineares regularizados
-e três \textit{ensembles} de árvores (Random Forest, XGBoost e LightGBM) são
-comparados por validação cruzada repetida, com regra de seleção definida
-antes da estimação, e o valor de cada bloco de preditores é medido pela
-retirada do bloco nas mesmas dobras. O modelo linear é selecionado nas duas
-trilhas, porque os \textit{ensembles} erram até 4,5\% menos com intervalos
-de confiança que incluem zero. Os dois questionários juntos reduzem o erro
-de previsão da proficiência em 0,76 ponto, ou 4,2\% (IC95\% de 0,02 a 1,50
-ponto). Na proporção de alfabetizados, o ganho não se distingue de zero. Só
-a hipótese do INSE se confirma nas duas trilhas. A do diretor fica não
-conclusiva, com aumento do erro acima da margem de 2\% e intervalo que
-inclui zero, e as do professor e da geografia não se confirmam.
-A explicação pelo SHAP, com o sinal conferido pelo LIME em escolas escolhidas antes da
-análise, põe o INSE em primeiro lugar na proporção em todas as 20 partições
-e a infraestrutura da Educação Infantil à frente na proficiência. O modelo
-erra mais nas escolas de INSE baixo, e incluir cor/raça não reduz essa
-diferença. Os resultados são associações no nível da escola e indicam que o
-INSE e a geografia já concentram a maior parte da capacidade de prever o
-desempenho das escolas.
+diretor do Saeb 2023 acrescentam, fora da amostra, à previsão dos desfechos
+de 604 escolas públicas do 2º ano do Ensino Fundamental além do nível
+socioeconômico (INSE) e da geografia. Os desfechos são a proporção de
+alunos alfabetizados e a proficiência média em Língua Portuguesa. Modelos
+lineares regularizados e três \textit{ensembles} de árvores são comparados
+por validação cruzada repetida, com regra de seleção definida antes da
+estimação, e o valor de cada bloco é medido pela sua retirada nas mesmas
+dobras. Os \textit{ensembles} não superam o modelo linear com intervalo que
+exclua zero, e o linear é selecionado nas duas trilhas. Os dois
+questionários juntos reduzem o erro da proficiência em 4,2\% (IC95\% de
+0,02 a 1,50 ponto). Na proporção, o ganho não se distingue de zero.
+Resumidos em 44 índices por tema, os questionários mantêm um ganho de
+3,0\% na proficiência. Só o INSE tem contribuição própria confirmada nas
+duas trilhas, numa leitura exploratória das hipóteses. O erro é maior nas
+escolas de INSE baixo, e o desfecho das escolas pequenas carrega ruído de
+medida. Os resultados são associações no nível da escola e indicam que os
+questionários, na forma atual, acrescentam pouco ao que o INSE já prevê.
 
 \vspace{\onelineskip}
 \noindent\textbf{Palavras-chave}: Saeb. Alfabetização. Aprendizado de máquina. Explicabilidade. Nível socioeconômico.
