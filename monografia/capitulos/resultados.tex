@@ -228,6 +228,17 @@ isso, como dois grupos de pontos, e o INSE, como uma escada de contribuições
 que crescem com o nível. A figura da proporção segue o mesmo padrão e está
 no Apêndice~\ref{ap:figuras}.
 
+O ranking soma a contribuição absoluta das variáveis de cada tema. Um tema
+com muitas variáveis, ou com variáveis correlacionadas entre si, tende a
+somar mais, e a contribuição de itens correlacionados se reparte entre eles
+de forma instável. O ranking descreve como o modelo selecionado usa as
+variáveis. A ablação mede o quanto o erro fora da amostra aumenta quando um
+bloco sai do modelo. As duas medidas podem divergir. Os temas do diretor
+estão entre os de maior contribuição na proficiência, e retirar o bloco do
+diretor aumenta o erro com intervalo que inclui zero. A divergência é
+compatível com informação que o bloco do diretor compartilha com o INSE e
+com o bloco do professor.
+
 \begin{figure}[H]
     \centering
     \caption{Contribuições SHAP das 12 variáveis principais na trilha de proficiência}
