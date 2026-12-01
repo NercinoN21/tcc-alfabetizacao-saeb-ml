@@ -239,6 +239,16 @@ diretor aumenta o erro com intervalo que inclui zero. A divergência é
 compatível com informação que o bloco do diretor compartilha com o INSE e
 com o bloco do professor.
 
+Como o modelo selecionado é linear, seus coeficientes padronizados
+(Tabela~\ref{tab:coeficientes}) ordenam as variáveis de forma próxima à do
+SHAP. Na proporção, os coeficientes estão na escala logit. O SHAP acrescenta
+à leitura dos coeficientes a soma das contribuições por tema na escala do
+desfecho e a decomposição da previsão de cada escola, que o LIME confere de
+forma independente. Para a ordenação global das variáveis, os coeficientes
+bastariam.
+
+\input{capitulos/resultados/tab_coeficientes}
+
 \begin{figure}[H]
     \centering
     \caption{Contribuições SHAP das 12 variáveis principais na trilha de proficiência}

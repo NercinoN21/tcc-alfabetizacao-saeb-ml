@@ -1,0 +1,39 @@
+\begin{table}[H]
+    \centering
+    \scriptsize
+    \caption{Os 10 maiores coeficientes do modelo linear selecionado em cada trilha}
+    \begin{tabular}{L{5.4cm}L{6.4cm}C{1.6cm}}
+        \toprule
+        \textbf{Variável} & \textbf{Tema} & \textbf{Coeficiente} \\
+        \midrule
+        \multicolumn{3}{l}{\textbf{Proporção de alfabetizados (escala logit)}: 79 de 429 coeficientes diferentes de zero} \\
+        \texttt{ESC\_INSE} & Nível socioeconômico (INSE) & $+$0,262 \\
+        \texttt{DIR\_TX\_Q141\_\_FORA\_ESCALA} & Merenda escolar & $-$0,113 \\
+        \texttt{DIR\_TX\_Q115} & Gestão democrática e colegiados & $-$0,090 \\
+        \texttt{DIR\_TX\_Q044\_\_FORA\_ESCALA} & Infraestrutura da Educação Infantil & $-$0,077 \\
+        \texttt{DIR\_TX\_Q117} & Gestão democrática e colegiados & $+$0,074 \\
+        \texttt{DIR\_TX\_Q218} & Formação continuada percebida (equipe) & $-$0,068 \\
+        \texttt{DIR\_TX\_Q014} & Formação e carreira do diretor & $+$0,067 \\
+        \texttt{PROF\_TX\_Q137} & Clima escolar: segurança e violência & $-$0,060 \\
+        \texttt{PROF\_TX\_Q128} & Clima escolar: relação com estudantes & $+$0,060 \\
+        \texttt{DIR\_TX\_Q170} & Composição de turmas e alocação de professores & $+$0,057 \\
+        \midrule
+        \multicolumn{3}{l}{\textbf{Proficiência média (pontos)}: 160 de 429 coeficientes diferentes de zero} \\
+        \texttt{ESC\_INSE} & Nível socioeconômico (INSE) & $+$3,27 \\
+        \texttt{DIR\_TX\_Q141\_\_FORA\_ESCALA} & Merenda escolar & $-$1,59 \\
+        \texttt{DIR\_TX\_Q038\_\_FORA\_ESCALA} & Infraestrutura da Educação Infantil & $-$1,45 \\
+        \texttt{DIR\_TX\_Q218} & Formação continuada percebida (equipe) & $-$1,42 \\
+        \texttt{DIR\_TX\_Q001} & Caracterização da escola (etapas oferecidas) & $+$1,28 \\
+        \texttt{DIR\_TX\_Q014} & Formação e carreira do diretor & $+$1,19 \\
+        \texttt{DIR\_TX\_Q119} & Caracterização institucional & $+$1,18 \\
+        \texttt{PROF\_TX\_Q074\_\_FORA\_ESCALA} & Infraestrutura da sala de aula (percepção) & $-$1,17 \\
+        \texttt{DIR\_TX\_Q117} & Gestão democrática e colegiados & $+$1,17 \\
+        \texttt{DIR\_TX\_Q204} & Projetos temáticos & $+$1,17 \\
+        \bottomrule
+    \end{tabular}
+    \vspace{0.1cm}
+    \begin{flushleft}
+    {\footnotesize Fonte: elaborada pelo autor, com base nos microdados do Saeb 2023 (Inep). Elastic Net ajustado no treino (483 escolas). Variáveis não nominais padronizadas: o coeficiente é a variação prevista por um desvio-padrão. O sufixo \texttt{\_\_FORA\_ESCALA} indica resposta fora da escala do item (por exemplo, ``Não se aplica'').}
+    \end{flushleft}
+    \label{tab:coeficientes}
+\end{table}
