@@ -886,7 +886,21 @@ do viés associado ao INSE e das variáveis. As
 Seções~\ref{sec:estrategia-empirica} a~\ref{sec:robustez} tratam da
 comparação de modelos, da seleção do modelo final, da explicabilidade (XAI,
 do inglês \textit{eXplainable Artificial Intelligence}), da robustez e do
-valor incremental dos blocos.
+valor incremental dos blocos. A Figura~\ref{fig:fluxograma} resume esse
+percurso, dos microdados à interpretação do modelo selecionado.
+
+\begin{figure}[H]
+    \centering
+    \caption{Percurso metodológico da pesquisa}
+    \includegraphics[width=\textwidth]{figuras/fluxograma_metodo.pdf}
+    \begin{flushleft}
+    {\footnotesize Fonte: elaborada pelo autor. CV: validação cruzada. As
+    etapas da faixa do meio usam só as 483 escolas de treino. A ablação da
+    faixa de baixo usa as 604 escolas, com os hiperparâmetros escolhidos no
+    treino (Seção~\ref{sec:robustez}).}
+    \end{flushleft}
+    \label{fig:fluxograma}
+\end{figure}
 
 \section{Fonte de dados e integração das bases}
 \label{sec:fonte-dados}
