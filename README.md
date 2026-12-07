@@ -2,7 +2,7 @@
 
 **Uma comparação de algoritmos aplicada ao 2º ano do Ensino Fundamental público (Saeb 2023)**
 Trabalho de Conclusão de Curso · Ciência de Dados para Negócios · UFPB
-Autor: Nercino José De Barros Neto · Orientador: Prof. Dr. Alessio Tony Cavalcanti De Almeida
+Autor: Nercino José De Barros Neto · Orientador: Prof. Dr. Aléssio Tony Cavalcanti De Almeida
 
 Base analítica no nível da **escola** (escolas públicas com 2º ano avaliado no Saeb 2023), construída a partir dos
 microdados de aluno, escola, professor e diretor. Pergunta: quanto os questionários contextuais de professor e
